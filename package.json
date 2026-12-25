@@ -1,0 +1,4 @@
+{"name":"bazarpk","private":true,"engines":{"node":">=22.9"},
+"scripts":{"dev":"next dev","build":"next build","start":"next start","setup":"node --env-file-if-exists=.env scripts/setup.mjs","typecheck":"tsc --noEmit"},
+"dependencies":{"next":"^15.5.9","react":"^19.1.0","react-dom":"^19.1.0","pg":"^8.13.0"},
+"devDependencies":{"typescript":"^5.7.0","@types/node":"^22.10.0","@types/react":"^19.1.0","@types/pg":"^8.11.0"}}
